@@ -8,3 +8,8 @@
 - recherche sur quelque points technique :
     - le repérage de rotation.
     - la reconnaissance de formes sur openCV.
+
+## 13/09/2018
+
+- tentative de mise en place d'environnement de développement pour windows
+- création de l'image modèle pour la carte
