@@ -2,7 +2,7 @@
 
 - mise en place du repository GIT sur github.
 - mise en place du Wiki.
-- listage des différents outils et technologies qui seront utilisé dans le projet.
+- listage des différents outils et technologies qui seront utilisés dans le projet.
 - création d'un premier modèle de dessin pour la carte.
 
 - recherche sur quelque points technique :
