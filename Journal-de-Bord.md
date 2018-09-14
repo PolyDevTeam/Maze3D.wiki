@@ -12,4 +12,5 @@
 ## 13/09/2018
 
 - tentative de mise en place d'environnement de développement pour windows
+- mise en place d'environnement de développement pour linux
 - création de l'image modèle pour la carte
