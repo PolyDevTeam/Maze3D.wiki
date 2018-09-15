@@ -14,3 +14,9 @@
 - tentative de mise en place d'environnement de développement pour windows
 - mise en place d'environnement de développement pour linux
 - création de l'image modèle pour la carte
+
+## 14/09/2018
+
+- Utilisation de la caméra via openCV
+- détection de bords avec méthode de Kanny
+- début de détection de formes
