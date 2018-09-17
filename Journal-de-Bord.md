@@ -20,3 +20,8 @@
 - utilisation de la caméra via openCV.
 - détection de bords avec méthode de Canny.
 - début de détection de formes.
+
+## 17/09/2018
+
+- mise en place environnement de développement windows et macOS.
+- début de la mise en place de l'homographie.
