@@ -11,7 +11,7 @@
 
 ## 13/09/2018
 
-- tentative de mise en place d'environnement de développement pour windows et macOS.
+- tentative de mise en place des environnements de développement pour windows et macOS.
 - mise en place d'environnement de développement pour linux.
 - création de l'image modèle pour la carte.
 
@@ -23,5 +23,5 @@
 
 ## 17/09/2018
 
-- mise en place environnement de développement windows et macOS.
-- début de la mise en place de l'homographie.
+- mise en place des environnements de développement pour windows et macOS.
+- début de la mise en place du calcul de l'homographie.
