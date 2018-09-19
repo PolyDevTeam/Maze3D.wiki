@@ -17,6 +17,11 @@ lien du site : https://www.opengl.org/
 
 ### Box2D
 
+- _Box2D est une bibliothèque logicielle libre de moteur physique 2D écrite en C++ par Erin Catto et publiée sous la licence zlib._
+
+source : https://fr.wikipedia.org/wiki/Box2D
+lien du site : http://box2d.org/
+
 ### GLFW
 
 - _GLFW (GL Frame Work) est une bibliothèque offrant un jeu de routines pour la gestion des fenêtres OpenGL, proposée en alternative à GLUT._
