@@ -27,5 +27,7 @@
 - début de la mise en place du calcul de l'homographie.
 
 ## 18/09/2018
+
 - mise en place de l'homographie.
 - créations de méthodes de détection de sommets et de lignes.
+- tentative d'amélioration de la détection de formes via méthode "erode/inflate"
