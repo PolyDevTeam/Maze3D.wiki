@@ -25,3 +25,7 @@
 
 - mise en place des environnements de développement pour windows et macOS.
 - début de la mise en place du calcul de l'homographie.
+
+## 18/09/2018
+- mise en place de l'homographie.
+- créations de méthodes de détection de sommets et de lignes.
