@@ -31,3 +31,8 @@
 - mise en place de l'homographie.
 - créations de méthodes de détection de sommets et de lignes.
 - tentative d'amélioration de la détection de formes via méthode "erode/inflate".
+
+## 21/09/2018
+
+- amélioration de l'homographie.
+- tentative de détection des coins de la zone de jeux via couleurs.
