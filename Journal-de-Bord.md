@@ -36,3 +36,9 @@
 
 - amélioration de l'homographie.
 - tentative de détection des coins de la zone de jeux via couleurs.
+
+## 09/10/2018
+
+- découpage de la zone de jeu de la feuille pendant l'initialisation.
+- amélioration de la détection des bords, les quatres formes utilisé (carré, pentagone, hexagone, triangle) sont maintenant quatre carrés.
+- amélioration de la détection des murs de la zone de jeu via Canny.
