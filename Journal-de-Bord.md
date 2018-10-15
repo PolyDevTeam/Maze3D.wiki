@@ -46,7 +46,7 @@
 
 ## 15/10/2018
 
-- début d'utilisation de GLFW et de GL, initialisation de GLFW et dessin dans une fenêtre. (code pas encore sur github)
+- début d'utilisation de GLFW et de GL, initialisation de GLFW et dessin dans une fenêtre.
 - mise en place d'une touche de reset, touche "r".
 - mise en place d'une touche de lancer d'initialisation, touche "espace".
 - début d'intégration de détection de murs et zone de jeu avec homographie.
