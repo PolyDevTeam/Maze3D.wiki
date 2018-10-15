@@ -42,3 +42,11 @@
 - découpage de la zone de jeu de la feuille pendant l'initialisation.
 - amélioration de la détection des bords, les quatres formes utilisé (carré, pentagone, hexagone, triangle) sont maintenant quatre carrés.
 - amélioration de la détection des murs de la zone de jeu via Canny.
+
+
+## 15/10/2018
+
+- début d'utilisation de GLFW et de GL, initialisation de GLFW et dessin dans une fenêtre.
+- mise en place d'une touche de reset touche "r".
+- tentative d'intégration de détection de murs et zone de jeu avec homographie. 
+
