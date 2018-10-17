@@ -50,3 +50,9 @@
 - mise en place d'une touche de reset, touche "r".
 - mise en place d'une touche de lancer d'initialisation, touche "espace".
 - début d'intégration de détection de murs et zone de jeu avec homographie.
+
+
+## 17/10/2018
+
+- début de dessin de "Mat" OpenCV dans une fenêtre GL.
+- Test de dessin de "Mat" avec un Échiquier.
