@@ -56,3 +56,11 @@
 
 - début de dessin de "Mat" OpenCV dans une fenêtre GL.
 - Test de dessin de "Mat" avec un Échiquier.
+
+
+## 19/10/2018
+
+- Création de de Textures GL via Matrices "Mat" d'OpenCV.
+- Test de dessin de d'un Échiquier avec texture.
+- Fonction pour redimensionner la fenêtre GL. 
+- Rangement des fonctions pour openGL dans les fichiers GL.hpp et GL.cpp.
