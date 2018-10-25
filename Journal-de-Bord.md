@@ -69,6 +69,7 @@
 ## 22/10/2018
 
 (code pas encore mis sur github)
-- Détection des points de départ et d'arrivé
-- Masquage des points de départ et d'arrivé pour la détections des Murs du labyrinthe
-- 
+- Détection des points de départ et d'arrivé.
+- Masquage des points de départ et d'arrivé pour la détections des Murs du labyrinthe.
+
+- Début de représentation des murs sur fenêtre GL.
