@@ -64,3 +64,11 @@
 - Test de dessin de d'un Échiquier avec texture.
 - Fonction pour redimensionner la fenêtre GL. 
 - Rangement des fonctions pour openGL dans les fichiers GL.hpp et GL.cpp.
+
+
+## 22/10/2018
+
+(code pas encore mis sur github)
+- Détection des points de départ et d'arrivé
+- Masquage des points de départ et d'arrivé pour la détections des Murs du labyrinthe
+- 
