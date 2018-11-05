@@ -1,4 +1,4 @@
-### Windows
+# Windows
 ## Étape 1
 
 Installer Visual Studio 2017
