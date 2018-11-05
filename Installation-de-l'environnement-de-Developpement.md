@@ -30,3 +30,15 @@ Puller le contenu du github
 ## Étape 5
 
 Ouvrir le dossier qui contient le contenu puller avec visual studio
+
+## Étape 6
+
+Ajouter la configuration release_64x
+
+## Étape 7
+
+sous visual studio Cmake -> générer
+
+## Étape 8
+
+Vous pouvez compiler & exécuter 
