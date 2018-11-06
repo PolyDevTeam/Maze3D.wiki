@@ -79,3 +79,7 @@
 - Masquage des points de départ et d'arrivé pour la détections des Murs du labyrinthe.
 - Début de représentation des murs sur fenêtre GL.
 - Inclusion de Box2D et début de codes.
+
+## 06/11/2018
+
+- Élagage du code source pour une meilleur lisibilité/compréhension.
