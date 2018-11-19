@@ -83,3 +83,8 @@
 ## 06/11/2018
 
 - Élagage du code source pour une meilleur lisibilité/compréhension.
+
+## 12/11/2018
+
+- Affichage complet du labyrinthe (sol, murs, point de départ & d'arrivé) avec GL.
+- recherche d'un moteur physique 3D (proposé : bullet https://github.com/bulletphysics/bullet3). 
