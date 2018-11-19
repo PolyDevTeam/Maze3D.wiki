@@ -88,3 +88,10 @@
 
 - Affichage complet du labyrinthe (sol, murs, point de départ & d'arrivé) avec GL.
 - recherche d'un moteur physique 3D (proposé : bullet https://github.com/bulletphysics/bullet3). 
+
+## 19/11/2018
+
+- Mise en place de lumière avec GL
+- Tentative de compilation et exécution pour Bullet3D (spoiler : Failed)
+- recherche d'un autre moteur physique 3D (nouvelle proposition : React Physique)
+- recherche sur le Calibrage Camera avec OpenCV pour Utiliser la matrice d'homographie en 3D
