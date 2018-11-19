@@ -93,5 +93,5 @@
 
 - Mise en place de lumière avec GL
 - Tentative de compilation et exécution pour Bullet3D (spoiler : Failed)
-- recherche d'un autre moteur physique 3D (nouvelle proposition : React Physique)
+- recherche d'un autre moteur physique 3D (nouvelle proposition : React Physique https://www.reactphysics3d.com/)
 - recherche sur le Calibrage Camera avec OpenCV pour Utiliser la matrice d'homographie en 3D
