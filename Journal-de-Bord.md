@@ -60,7 +60,7 @@
 
 ## 19/10/2018
 
-- Création de de Textures GL via Matrices "Mat" d'OpenCV.
+- Création de Textures GL via Matrices "Mat" d'OpenCV.
 - Test de dessin de d'un Échiquier avec texture.
 - Fonction pour redimensionner la fenêtre GL. 
 - Rangement des fonctions pour openGL dans les fichiers GL.hpp et GL.cpp.
@@ -70,13 +70,13 @@
 
 (code pas encore mis sur github)
 - Détection des points de départ et d'arrivé.
-- Masquage des points de départ et d'arrivé pour la détections des Murs du labyrinthe.
+- Masquage des points de départ et d'arrivé pour la détection des murs du labyrinthe.
 - Début de représentation des murs sur fenêtre GL.
 
 ## 05/11/2018
 
 - Détection des points de départ et d'arrivé.
-- Masquage des points de départ et d'arrivé pour la détections des Murs du labyrinthe.
+- Masquage des points de départ et d'arrivé pour la détection des murs du labyrinthe.
 - Début de représentation des murs sur fenêtre GL.
 - Inclusion de Box2D et début de codes.
 
@@ -91,7 +91,7 @@
 
 ## 19/11/2018
 
-- Mise en place de lumière avec GL
-- Tentative de compilation et exécution pour Bullet3D (spoiler : Failed)
-- recherche d'un autre moteur physique 3D (nouvelle proposition : React Physique https://www.reactphysics3d.com/)
-- recherche sur le Calibrage Camera avec OpenCV pour Utiliser la matrice d'homographie en 3D
+- Mise en place de lumière avec GL.
+- Tentative de compilation et exécution pour Bullet3D (Échec).
+- recherche d'un autre moteur physique 3D (nouvelle proposition : React Physics 3D https://www.reactphysics3d.com/).
+- recherche sur le calibrage caméra avec OpenCV pour calculer la matrice de rotation du labyrinthe.
