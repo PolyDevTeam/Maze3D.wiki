@@ -24,7 +24,10 @@ lien du site : http://box2d.org/
 
 ### Bullet Physics
 
-- Bullet est une bibliothèque logicielle libre se plaçant dans la catégorie des moteurs physiques. Elle sert à simuler l'interaction physique entre différents corps. Le projet est hébergé sur GitHub (auparavant, il le fut tout d'abord sur SourceForge.net puis sur Google Code) et est distribué sous Licence zlib. L'auteur principal est Erwin Coumans, qui a travaillé précédemment sur le projet Havok.
+- _Bullet est une bibliothèque logicielle libre se plaçant dans la catégorie des moteurs physiques. Elle sert à simuler l'interaction physique entre différents corps.
+
+source : https://fr.wikipedia.org/wiki/Bullet_(moteur_physique)
+lien du site : https://github.com/bulletphysics/bullet3
 
 ### GLFW
 
