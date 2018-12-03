@@ -22,6 +22,10 @@ lien du site : https://www.opengl.org/
 source : https://fr.wikipedia.org/wiki/Box2D
 lien du site : http://box2d.org/
 
+### Bullet Physics
+
+- Bullet est une bibliothèque logicielle libre se plaçant dans la catégorie des moteurs physiques. Elle sert à simuler l'interaction physique entre différents corps. Le projet est hébergé sur GitHub (auparavant, il le fut tout d'abord sur SourceForge.net puis sur Google Code) et est distribué sous Licence zlib. L'auteur principal est Erwin Coumans, qui a travaillé précédemment sur le projet Havok.
+
 ### GLFW
 
 - _GLFW (GL Frame Work) est une bibliothèque offrant un jeu de routines pour la gestion des fenêtres OpenGL, proposée en alternative à GLUT._
