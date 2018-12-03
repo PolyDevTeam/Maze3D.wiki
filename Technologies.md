@@ -24,7 +24,7 @@ lien du site : http://box2d.org/
 
 ### Bullet Physics
 
-- _Bullet _est une bibliothèque logicielle libre se plaçant dans la catégorie des moteurs physiques. Elle sert à simuler l'interaction physique entre différents corps.
+- _Bullet est une bibliothèque logicielle libre se plaçant dans la catégorie des moteurs physiques. Elle sert à simuler l'interaction physique entre différents corps._
 
 source : https://fr.wikipedia.org/wiki/Bullet_(moteur_physique)
 lien du site : https://github.com/bulletphysics/bullet3
