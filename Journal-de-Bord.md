@@ -101,3 +101,10 @@
 
 - Tentative de compilation et exécution pour React Physics 3D(Échec).
 - début de code pour le calibrage caméra avec OpenCV pour calculer la matrice de rotation du labyrinthe.
+
+## 06/12/2018
+
+- Compilation et exécution avec succès de la librairie Bullet3D.
+- Calibrage de la caméra avec OpenCV.
+- utilisation de la matrice de calibrage caméra avec la matrice d'homographie pour calculer la matrice de rotation.
+- Rotation du labyrinthe sur GL via la matrice de rotation.
