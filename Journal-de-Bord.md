@@ -95,3 +95,9 @@
 - Tentative de compilation et exécution pour Bullet3D (Échec).
 - recherche d'un autre moteur physique 3D (nouvelle proposition : React Physics 3D https://www.reactphysics3d.com/).
 - recherche sur le calibrage caméra avec OpenCV pour calculer la matrice de rotation du labyrinthe.
+
+
+## 26/11/2018
+
+- Tentative de compilation et exécution pour React Physics 3D(Échec).
+- début de code pour le calibrage caméra avec OpenCV pour calculer la matrice de rotation du labyrinthe.
