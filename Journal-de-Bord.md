@@ -86,12 +86,12 @@
 
 ## 12/11/2018
 
-- Affichage complet du labyrinthe (sol, murs, point de départ & d'arrivé) avec GL.
+- Affichage complet du labyrinthe (sol, murs, point de départ & d'arrivé) avec OpenGL.
 - recherche d'un moteur physique 3D (proposé : bullet https://github.com/bulletphysics/bullet3). 
 
 ## 19/11/2018
 
-- Mise en place de lumière avec GL.
+- Mise en place de lumière avec OpenGL.
 - Tentative de compilation et exécution pour Bullet3D (Échec).
 - recherche d'un autre moteur physique 3D (nouvelle proposition : React Physics 3D https://www.reactphysics3d.com/).
 - recherche sur le calibrage caméra avec OpenCV pour calculer la matrice de rotation du labyrinthe.
@@ -106,5 +106,5 @@
 
 - Compilation et exécution avec succès de la librairie Bullet3D.
 - Calibrage de la caméra avec OpenCV.
-- utilisation de la matrice de calibrage caméra avec la matrice d'homographie pour calculer la matrice de rotation.
+- Utilisation de la matrice de calibrage caméra avec la matrice d'homographie pour calculer la matrice de rotation.
 - Rotation du labyrinthe sur GL via la matrice de rotation.
